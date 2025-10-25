@@ -1,0 +1,33 @@
+.serie-row {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.serie-row:hover {
+  background-color: #e3f2fd !important;
+}
+
+.serie-row.selected {
+  background-color: #bbdefb !important;
+}
+
+.serie-detail {
+  animation: fadeIn 0.3s ease-in;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.serie-detail img {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
